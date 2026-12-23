@@ -1,0 +1,58 @@
+[
+  {
+    "set_id": "OGN",
+    "name": "Origins",
+    "release_date": "2025-10-31",
+    "image_path": "sets/OGN.png",
+    "promo": false
+  },
+  {
+    "set_id": "OGS",
+    "name": "Proving Grounds",
+    "release_date": "2025-10-31",
+    "image_path": "sets/OGS.png",
+    "promo": false
+  },
+  {
+    "set_id": "ARC",
+    "name": "Arcane Box Set",
+    "release_date": "2026-01-30",
+    "image_path": "sets/ARC.png",
+    "promo": true
+  },
+  {
+    "set_id": "SFD",
+    "name": "Spiritforged",
+    "release_date": "2026-02-13",
+    "image_path": "sets/SFD.png",
+    "promo": false
+  },
+  {
+    "set_id": "UNL",
+    "name": "Unleashed",
+    "release_date": "2026-05-08",
+    "image_path": "sets/UNL.png",
+    "promo": false
+  },
+  {
+    "set_id": "VEN",
+    "name": "Vendetta",
+    "release_date": "2026-07-31",
+    "image_path": "sets/VEN.png",
+    "promo": false
+  },
+  {
+    "set_id": "T1S",
+    "name": "T1 2025 Worlds",
+    "release_date": "2026-08-20",
+    "image_path": "sets/T1S.png",
+    "promo": true
+  },
+  {
+    "set_id": "RAD",
+    "name": "Radiance",
+    "release_date": "2026-10-23",
+    "image_path": "sets/RAD.png",
+    "promo": false
+  }
+]
